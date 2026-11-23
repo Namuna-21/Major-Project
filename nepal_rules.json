@@ -1,0 +1,953 @@
+{
+  "Mustang": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat"
+      ],
+      "marginal_crops": [
+        "buckwheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "buckwheat"
+      ],
+      "marginal_crops": [
+        "wheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [
+        "barley"
+      ],
+      "marginal_crops": [
+        "wheat"
+      ],
+      "excluded_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "faba_bean",
+        "peas"
+      ]
+    },
+    "basis": "High-altitude crop calendar and Mustang agricultural evidence",
+    "status": "draft"
+  },
+  "Manang": {
+    "spring": {
+      "core_crops": [
+        "barley",
+        "wheat",
+        "potato"
+      ],
+      "marginal_crops": [
+        "buckwheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "barley",
+        "wheat",
+        "buckwheat",
+        "potato"
+      ],
+      "marginal_crops": [
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [],
+      "marginal_crops": [],
+      "excluded_crops": [
+        "potato",
+        "barley",
+        "buckwheat",
+        "wheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "faba_bean",
+        "peas"
+      ]
+    },
+    "basis": "High-altitude Manang agricultural calendar; winter cultivation restricted by snow",
+    "status": "draft"
+  },
+  "Dolpa": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "buckwheat",
+        "wheat"
+      ],
+      "marginal_crops": [
+        "faba_bean",
+        "peas"
+      ],
+      "excluded_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "buckwheat"
+      ],
+      "marginal_crops": [
+        "wheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [],
+      "marginal_crops": [
+        "barley"
+      ],
+      "excluded_crops": [
+        "potato",
+        "buckwheat",
+        "wheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "faba_bean",
+        "peas"
+      ]
+    },
+    "basis": "High-altitude Himalayan cropping pattern",
+    "status": "draft"
+  },
+  "Humla": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat",
+        "buckwheat"
+      ],
+      "marginal_crops": [
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "buckwheat"
+      ],
+      "marginal_crops": [
+        "wheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [],
+      "marginal_crops": [],
+      "excluded_crops": [
+        "potato",
+        "barley",
+        "buckwheat",
+        "wheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "faba_bean",
+        "peas"
+      ]
+    },
+    "basis": "High-altitude Himalayan cropping pattern",
+    "status": "draft"
+  },
+  "Mugu": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat",
+        "buckwheat"
+      ],
+      "marginal_crops": [
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "buckwheat"
+      ],
+      "marginal_crops": [
+        "wheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [],
+      "marginal_crops": [],
+      "excluded_crops": [
+        "potato",
+        "barley",
+        "buckwheat",
+        "wheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "faba_bean",
+        "peas"
+      ]
+    },
+    "basis": "High-altitude Himalayan cropping pattern",
+    "status": "draft"
+  },
+  "Jumla": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat",
+        "buckwheat",
+        "maize",
+        "proso_millet"
+      ],
+      "marginal_crops": [
+        "faba_bean",
+        "lentil"
+      ],
+      "excluded_crops": [
+        "finger_millet",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "buckwheat",
+        "maize",
+        "proso_millet"
+      ],
+      "marginal_crops": [
+        "wheat",
+        "faba_bean",
+        "lentil"
+      ],
+      "excluded_crops": [
+        "finger_millet",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [
+        "barley",
+        "wheat"
+      ],
+      "marginal_crops": [
+        "lentil"
+      ],
+      "excluded_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "kidney_bean",
+        "chickpea",
+        "faba_bean",
+        "peas"
+      ]
+    },
+    "basis": "Mid/high-hill agricultural cropping pattern",
+    "status": "draft"
+  },
+  "Bajhang": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat",
+        "buckwheat"
+      ],
+      "marginal_crops": [
+        "faba_bean",
+        "maize"
+      ],
+      "excluded_crops": [
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "buckwheat",
+        "maize",
+        "proso_millet"
+      ],
+      "marginal_crops": [
+        "wheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "finger_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [
+        "barley",
+        "wheat"
+      ],
+      "marginal_crops": [
+        "lentil"
+      ],
+      "excluded_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "kidney_bean",
+        "chickpea",
+        "faba_bean",
+        "peas"
+      ]
+    },
+    "basis": "High-hill agricultural cropping pattern",
+    "status": "draft"
+  },
+  "Darchula": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat",
+        "buckwheat"
+      ],
+      "marginal_crops": [
+        "faba_bean",
+        "maize"
+      ],
+      "excluded_crops": [
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "buckwheat",
+        "maize",
+        "proso_millet"
+      ],
+      "marginal_crops": [
+        "wheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "finger_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [
+        "barley",
+        "wheat"
+      ],
+      "marginal_crops": [
+        "lentil"
+      ],
+      "excluded_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "kidney_bean",
+        "chickpea",
+        "faba_bean",
+        "peas"
+      ]
+    },
+    "basis": "High-hill agricultural cropping pattern",
+    "status": "draft"
+  },
+  "Rasuwa": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat",
+        "buckwheat"
+      ],
+      "marginal_crops": [
+        "maize",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "buckwheat",
+        "maize",
+        "proso_millet"
+      ],
+      "marginal_crops": [
+        "wheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "finger_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [
+        "barley",
+        "wheat"
+      ],
+      "marginal_crops": [
+        "lentil"
+      ],
+      "excluded_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "kidney_bean",
+        "chickpea",
+        "faba_bean",
+        "peas"
+      ]
+    },
+    "basis": "High-hill agricultural cropping pattern",
+    "status": "draft"
+  },
+  "Dolakha": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat",
+        "buckwheat",
+        "maize"
+      ],
+      "marginal_crops": [
+        "proso_millet",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "finger_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "proso_millet",
+        "finger_millet"
+      ],
+      "marginal_crops": [
+        "barley",
+        "wheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [
+        "barley",
+        "wheat",
+        "lentil"
+      ],
+      "marginal_crops": [
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "basis": "Mid/high-hill agricultural cropping pattern",
+    "status": "draft"
+  },
+  "Solukhumbu": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat",
+        "buckwheat"
+      ],
+      "marginal_crops": [
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "buckwheat"
+      ],
+      "marginal_crops": [
+        "wheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [],
+      "marginal_crops": [],
+      "excluded_crops": [
+        "potato",
+        "barley",
+        "buckwheat",
+        "wheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "faba_bean",
+        "peas"
+      ]
+    },
+    "basis": "High-altitude Himalayan cropping pattern",
+    "status": "draft"
+  },
+  "Sankhuwasabha": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat",
+        "maize",
+        "proso_millet"
+      ],
+      "marginal_crops": [
+        "buckwheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "finger_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "buckwheat"
+      ],
+      "marginal_crops": [
+        "barley",
+        "wheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [
+        "barley",
+        "wheat",
+        "lentil"
+      ],
+      "marginal_crops": [
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "basis": "High/mid-hill agricultural cropping pattern",
+    "status": "draft"
+  },
+  "Taplejung": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat",
+        "buckwheat",
+        "maize",
+        "proso_millet"
+      ],
+      "marginal_crops": [
+        "faba_bean",
+        "finger_millet"
+      ],
+      "excluded_crops": [
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "finger_millet",
+        "proso_millet"
+      ],
+      "marginal_crops": [
+        "barley",
+        "wheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [
+        "barley",
+        "wheat",
+        "lentil"
+      ],
+      "marginal_crops": [
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "basis": "Mid/high-hill agricultural cropping pattern",
+    "status": "draft"
+  },
+  "Gorkha": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat",
+        "maize",
+        "proso_millet"
+      ],
+      "marginal_crops": [
+        "buckwheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "finger_millet",
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "potato"
+      ],
+      "marginal_crops": [
+        "buckwheat",
+        "barley",
+        "wheat"
+      ],
+      "excluded_crops": [
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "faba_bean",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [
+        "barley",
+        "wheat",
+        "lentil"
+      ],
+      "marginal_crops": [
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "basis": "Mid-hill agricultural cropping pattern",
+    "status": "draft"
+  },
+  "Myagdi": {
+    "spring": {
+      "core_crops": [
+        "potato",
+        "barley",
+        "wheat",
+        "buckwheat",
+        "maize",
+        "proso_millet"
+      ],
+      "marginal_crops": [
+        "faba_bean",
+        "finger_millet"
+      ],
+      "excluded_crops": [
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "summer": {
+      "core_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "finger_millet",
+        "proso_millet"
+      ],
+      "marginal_crops": [
+        "barley",
+        "wheat",
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "lentil",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "winter": {
+      "core_crops": [
+        "barley",
+        "wheat",
+        "lentil"
+      ],
+      "marginal_crops": [
+        "faba_bean"
+      ],
+      "excluded_crops": [
+        "potato",
+        "buckwheat",
+        "maize",
+        "finger_millet",
+        "proso_millet",
+        "kidney_bean",
+        "chickpea",
+        "peas"
+      ]
+    },
+    "basis": "Mid/high-hill agricultural cropping pattern",
+    "status": "draft"
+  }
+}

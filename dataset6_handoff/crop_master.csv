@@ -1,0 +1,7 @@
+crop,icimod_code,yearbook_label,nepali_name,scientific_name,ecocrop_search_name,notes
+potato,PT,Potato,Alu,Solanum tuberosum,Potato (Solanum tuberosum),Listed under cash crops in the yearbooks (Table 2.3)
+barley,BL,Barley,Jau,Hordeum vulgare,Barley (Hordeum vulgare),Includes hulless/naked barley grown at altitude
+buckwheat,BW,Buckwheat,Fapar,Fagopyrum esculentum,Buckwheat (Fagopyrum esculentum),Statistic does not separate common buckwheat from Tartary buckwheat (F. tataricum); ICIMOD has buckwheat only for 2010/11-2013/14
+wheat,WT,Wheat,Gahun,Triticum aestivum,Wheat (Triticum aestivum),Winter crop
+maize,MZ,Maize,Makai,Zea mays,Maize (Zea mays),
+millet,ML,Millet,Kodo,Eleusine coracana (assumed),Finger millet (Eleusine coracana),ASSUMPTION: the national 'millet' statistic is mostly finger millet (kodo); confirm with supervisor. Not grown in Mustang.
