@@ -1,0 +1,16 @@
+crop_id,crop_name,master_status
+CR01,Potato,PROPOSED
+CR02,Barley,PROPOSED
+CR03,Buckwheat,PROPOSED
+CR04,Wheat,PROPOSED
+CR05,Maize,PROPOSED
+CR06,Finger millet,PROPOSED
+CR07,Proso millet,PROPOSED
+CR08,Lentil,PROPOSED
+CR09,Kidney bean,PROPOSED
+CR10,Chickpea,PROPOSED
+CR11,Faba bean,PROPOSED
+CR12,Peas,PROPOSED
+CR13,Millet (unspecified),PROPOSED
+CR14,Cowpea,PROPOSED
+CR15,Beans (aggregate),PROPOSED

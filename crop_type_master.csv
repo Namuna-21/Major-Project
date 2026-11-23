@@ -1,0 +1,17 @@
+crop_type_id,crop_id,crop_type_name,master_status
+CR01-T01,CR01,General potato,PROPOSED
+CR02-T01,CR02,Spring barley,PROPOSED
+CR02-T02,CR02,Winter barley,PROPOSED
+CR03-T01,CR03,Common buckwheat,PROPOSED
+CR03-T02,CR03,Tartary buckwheat,PROPOSED
+CR04-T01,CR04,Spring wheat,PROPOSED
+CR04-T02,CR04,Winter wheat,PROPOSED
+CR05-T01,CR05,General maize,PROPOSED
+CR06-T01,CR06,General finger millet,PROPOSED
+CR07-T01,CR07,General proso millet,PROPOSED
+CR08-T01,CR08,General lentil,PROPOSED
+CR09-T01,CR09,General kidney bean,PROPOSED
+CR10-T01,CR10,General chickpea,PROPOSED
+CR11-T01,CR11,General faba bean,PROPOSED
+CR12-T01,CR12,General peas,PROPOSED
+CR14-T01,CR14,General cowpea,PROPOSED
