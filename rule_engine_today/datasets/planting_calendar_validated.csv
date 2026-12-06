@@ -1,0 +1,10 @@
+record_id,zone_id,crop,variety,bs_start_month,bs_start_day,bs_end_month,bs_end_day,evidence_status,source_note
+CC001,LM,Potato,General,11,15,12,15,OFFICIAL_MONTH_DAY,AKC Mustang Agriculture Statistics Booklet 2082-83
+CC002,LM,Barley,Naked barley uwa,7,15,8,15,CONFLICTING_EVIDENCE,AKC Mustang booklet and other local sources differ
+CC021,UM,Barley,Naked barley uwa,11,15,11,30,OFFICIAL_MONTH_DAY,AKC Mustang Agriculture Statistics Booklet 2082-83
+CC023,UM,Wheat,General,12,1,12,15,OFFICIAL_MONTH_DAY,AKC Mustang Agriculture Statistics Booklet 2082-83
+CC011,MN_UPPER,Potato,General,12,,1,,OFFICIAL_MONTH_RANGE,AKC Chame Manang baseline report Table 8
+CC013,MN_UPPER,Barley,Naked barley uwa,12,,1,,OFFICIAL_MONTH_RANGE,AKC Chame Manang baseline report Table 8
+CC014,MN_UPPER,Wheat,General,12,,1,,OFFICIAL_MONTH_RANGE,AKC Chame Manang baseline report Table 8 spring crop
+CC014,MN_UPPER,Wheat,General,6,,7,,OFFICIAL_MONTH_RANGE,AKC Chame Manang baseline report Table 8 autumn crop
+CC015,MN_UPPER,Buckwheat,sweet (common),2,1,2,7,OFFICIAL_MONTH_RANGE,AKC Chame Manang baseline report Table 8 first week of Jestha

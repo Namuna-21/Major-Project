@@ -1,0 +1,9 @@
+crop_type_id,start_month,start_day,end_month,end_day,source_note
+CT01,3,15,10,17,"Potato spring. Sow Chaitra, harvest Bhadra lower belts. Approx."
+CT02,2,28,8,31,"Barley spring Upper Mustang. Sow Falgun 15-30, harvest Shrawan-Bhadra. Approx."
+CT03,6,1,10,31,"Buckwheat summer. Sweet buckwheat sown early June, harvested by October (Annapurna Express, Lower Mustang)."
+CT04,3,15,9,1,"Wheat spring. Sow Chaitra 1-15 Upper Mustang, harvest Shrawan 15-Bhadra 16. Approx."
+CT05,2,28,10,17,"Maize summer. Sow Falgun 15-Chaitra end, harvest Asoj. Approx."
+CT06,5,15,10,17,"Proso millet summer. Sow Jestha 15-Asar 15, harvest Shrawan-Asoj (derived from 60-90 day cycle and 4.5 months in Mugu). Sowing-to-harvest window."
+CT07,10,18,7,16,"Barley winter. Sow Kartik 15-Mangsir 15 Lower Mustang, harvest Jestha-Asar. Crosses New Year."
+CT08,11,17,5,14,"Wheat winter. Sow Mangsir Lower Mustang, harvest Chaitra-Baisakh. Crosses New Year."

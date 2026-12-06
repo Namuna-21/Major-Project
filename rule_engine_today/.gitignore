@@ -1,0 +1,3 @@
+outputs/*
+!outputs/planting_A01_2027-03-05.csv
+!outputs/rule_results.csv
