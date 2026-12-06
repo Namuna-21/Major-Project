@@ -1,0 +1,9 @@
+location_id,location_name,query_date,crop_id,crop,crop_type_id,source_crop_id,season_status,altitude_m,soil_ph_0_5cm,mean_gdd,min_gdd_required,mean_frost_free_days,min_frost_free_days_required,soil_ph_status,years_used_for_weather_summary,gdd_base_temp_c,status,first_failed_check,reason
+A01,Jomsom,2026-12-03,CT01,Potato,CT01,CR01,failed,2735.0,6.8,1962.075,1809,198.8125,185,passed,16,5.0,rejected,season,out of season
+A01,Jomsom,2026-12-03,CT02,Barley,CT02,CR02,failed,2735.0,6.8,1509.875,1359,157.0625,143,passed,16,5.0,rejected,season,out of season
+A01,Jomsom,2026-12-03,CT03,Buckwheat,CT03,CR03,failed,2735.0,6.8,1689.4250000000002,1595,150.0625,151,passed,16,5.0,rejected,season,out of season
+A01,Jomsom,2026-12-03,CT04,Wheat,CT04,CR04,failed,2735.0,6.8,1514.796875,1371,152.9375,139,passed,16,5.0,rejected,season,out of season
+A01,Jomsom,2026-12-03,CT05,Maize,CT05,CR05,failed,2735.0,6.8,1970.115625,1809,203.9375,190,passed,16,5.0,rejected,season,out of season
+A01,Jomsom,2026-12-03,CT06,Proso Millet,CT06,CR06,failed,2735.0,6.8,1762.83125,1658,155.8125,156,passed,16,5.0,rejected,season,out of season
+A01,Jomsom,2026-12-03,CT07,Barley,CT07,CR02,passed,2735.0,6.8,1189.7099999999998,1122,181.6,191,passed,15,5.0,rejected,frost,too many frost days
+A01,Jomsom,2026-12-03,CT08,Wheat,CT08,CR04,passed,2735.0,6.8,376.06000000000006,273,94.13333333333334,99,passed,15,5.0,rejected,frost,too many frost days

@@ -1,0 +1,5 @@
+record_id,component_name,standard_crop_name,standard_scientific_name,crop_id,crop_type_id,mapping_status,source_reference,mapping_basis
+CC009,Bodi,Cowpea,Vigna unguiculata,CR14,CR14-T01,PROPOSED,S18,Bodi mapped to Cowpea using NARC crop identification.
+CC019,Bodi,Cowpea,Vigna unguiculata,CR14,CR14-T01,PROPOSED,S20,Bodi component identified as Cowpea.
+CC019,Simi,Beans (aggregate),,CR15,,PROPOSED,S20,Bean component; exact species/type not established.
+CC031,Beans,Beans (aggregate),,CR15,,PROPOSED,S1,Generic Beans; exact species/type not established.
